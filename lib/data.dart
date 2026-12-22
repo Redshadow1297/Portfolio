@@ -37,7 +37,7 @@ const kProfile = Profile(
   phone: '+919730028611',
   github: 'https://github.com/Redshadow1297',
   linkedin: 'https://www.linkedin.com/in/amol-shinde-982570353/',
-  resumeUrl:'https://drive.google.com/file/d/1he3__GFbIAa-mMpq4NbHcoPQ-2R6-hyO/view?usp=drivesdk',
+  resumeUrl:'https://drive.google.com/uc?export=download&id=1he3__GFbIAa-mMpq4NbHcoPQ-2R6-hyO',
   about:
       'I am a Flutter developer with over a year of experience building '
       'business apps used by real teams: attendance and leave management, '
