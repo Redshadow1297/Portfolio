@@ -133,5 +133,5 @@ const kEducation = <Education>[
     'Dr. Babasaheb Ambedkar Technological University',
     '2017 to 2021',
   ),
-  Education('Diploma in Information Technology', '', '2014 to 2017'),
+  Education('Diploma in Information Technology', 'Institute Of Civil and Rural Engineering, Gargoti', '2014 to 2017'),
 ];
