@@ -1,7 +1,5 @@
 import 'dart:math' as math;
 import 'dart:ui' show ImageFilter;
-
-import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -1162,11 +1160,11 @@ class _ContactButtons extends StatelessWidget {
           label: 'Email me',
           onTap: () => _open('mailto:${kProfile.email}'),
         ),
-        if (kIsWeb && kHasResumePdf)
+                if (kProfile.resumeUrl.isNotEmpty)
           _GhostButton(
             icon: Icons.description_outlined,
             label: 'Resume',
-            onTap: () => _open(Uri.base.resolve('resume.pdf').toString()),
+            onTap: () => _open(kProfile.resumeUrl),
           ),
         _GhostButton(
           icon: Icons.code,

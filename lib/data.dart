@@ -10,6 +10,7 @@ class Profile {
   final String github;
   final String linkedin;
   final String about;
+  final String resumeUrl;
 
   const Profile({
     required this.name,
@@ -21,6 +22,7 @@ class Profile {
     required this.github,
     required this.linkedin,
     required this.about,
+    required this.resumeUrl
   });
 }
 
@@ -35,6 +37,7 @@ const kProfile = Profile(
   phone: '+919730028611',
   github: 'https://github.com/Redshadow1297',
   linkedin: 'https://www.linkedin.com/in/amol-shinde-982570353/',
+  resumeUrl:'https://drive.google.com/file/d/1he3__GFbIAa-mMpq4NbHcoPQ-2R6-hyO/view?usp=drivesdk',
   about:
       'I am a Flutter developer with over a year of experience building '
       'business apps used by real teams: attendance and leave management, '
@@ -45,7 +48,7 @@ const kProfile = Profile(
 );
 
 /// Set to true after you copy your resume to `web/resume.pdf`.
-const bool kHasResumePdf = false;
+// const bool kHasResumePdf = false;
 
 class SkillGroup {
   final String title;
